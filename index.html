@@ -5,9 +5,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SBA 1 - Website</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <img class="logo-img"
+                    src="https://perscholas.org/wp-content/themes/per-scholas/assets/images/logo-30year1.svg"
+                    alt="per-scholas-logo">
+            </a>
+
+            <nav class="nav">
+                <a href="#">locations</a>
+                <a href="#">prospective learners</a>
+                <a href="#">for business</a>
+                <a href="#">donate</a>
+                <a href="#">about</a>
+                <a href="#" class="nav-cta">Apply Now</a>
+            </nav>
+
+            <!-- Hamburge -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+            <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+                <b class="text-menu">Menu</b>
+                <b class="text-close">close</b>
+
+            </label>
+
+            <!-- Mobile menu -->
+            <div class="mobile-menu" hidden>
+                <a class="mobile-menu-dropdown" href="#">locations</a>
+                <a class="mobile-menu-dropdown" href="#">prospective learners</a>
+                <a href="#">for business</a>
+                <a href="#">donate</a>
+                <a href="#">about</a>
+            </div>
+        </div>
+    </header>
 
 </body>
 
